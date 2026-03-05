@@ -1,0 +1,18 @@
+discord-multi-ai-bot/
+├── bot.py                 # Main bot file (START HERE)
+├── ai_router.py           # Smart AI routing
+├── config.py              # Configuration
+├── apis/
+│   ├── __init__.py
+│   ├── gemini_api.py
+│   ├── claude_api.py
+│   ├── openai_api.py
+│   └── groq_api.py
+├── utils/
+│   ├── __init__.py
+│   ├── detector.py
+│   ├── cache_manager.py
+│   └── rate_limiter.py
+├── .env                   # API Keys (CREATE THIS)
+├── requirements.txt       # Dependencies
+└── README.md             # Setup instructions
